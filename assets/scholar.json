@@ -1,8 +1,8 @@
 {
   "profile_url": "https://scholar.google.com/citations?user=dPrvOpQAAAAJ&hl=zh-CN",
   "status": "ok",
-  "updated_at": "2026-11-23T09:11:24Z",
-  "total_citations": 30,
+  "updated_at": "2026-12-06T08:56:43Z",
+  "total_citations": 31,
   "papers": [
     {
       "title": "Cinetechbench: A benchmark for cinematographic technique understanding and generation",
@@ -11,7 +11,7 @@
     },
     {
       "title": "VGIF-Score: Interpretable and Diagnostic Evaluation of Spatio-Temporal Instruction Following in Video Generation",
-      "citations": 1,
+      "citations": 2,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dPrvOpQAAAAJ&pagesize=100&citation_for_view=dPrvOpQAAAAJ:d1gkVwhDpl0C"
     },
     {
