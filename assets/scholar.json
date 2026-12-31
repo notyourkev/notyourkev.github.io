@@ -1,12 +1,12 @@
 {
   "profile_url": "https://scholar.google.com/citations?user=dPrvOpQAAAAJ&hl=zh-CN",
   "status": "ok",
-  "updated_at": "2026-12-30T07:59:23Z",
-  "total_citations": 37,
+  "updated_at": "2026-12-31T07:59:36Z",
+  "total_citations": 38,
   "papers": [
     {
       "title": "Cinetechbench: A benchmark for cinematographic technique understanding and generation",
-      "citations": 32,
+      "citations": 33,
       "scholar_url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=dPrvOpQAAAAJ&pagesize=100&citation_for_view=dPrvOpQAAAAJ:u5HHmVD_uO8C"
     },
     {
